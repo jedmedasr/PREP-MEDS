@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "checkedAt": "2026-12-08T00:44:25.190Z",
+  "previousStateHash": "ac1bdfc6f4928c65a9fee620b382e420bb2adadbc7f68bf386de102fa0c319c4",
+  "comprehensive": false,
+  "observations": {
+    "cc252d906a69d2d7b9b69777d95657f8014d05cc5ec7182aded5b175c432cc61": {
+      "url": "https://www.asge.org/docs/default-source/education/practice_guidelines/doc-antithrombotics.pdf",
+      "finalUrl": "https://www.asge.org/docs/default-source/education/practice_guidelines/doc-antithrombotics.pdf",
+      "hash": "f629180d4f847278bd3409aa0aef63cd2343f8dbfe69743356408e03bd853790",
+      "bytes": 288061,
+      "contentType": "application/pdf",
+      "etag": null,
+      "lastModified": null,
+      "available": true,
+      "notModified": false,
+      "sourceId": "asge-antithrombotics-2016",
+      "kind": "primary",
+      "checkedAt": "2026-12-08T00:44:25.190Z"
+    },
+    "18ec828a6eb60db9e65cae855e5d1dc65d266e9a46fdb9144fd86ce0dccb1f69": {
+      "url": "https://www.asge.org/home/resources/publications/guidelines",
+      "finalUrl": "https://www.asge.org/home/resources/publications/guidelines",
+      "hash": "6bcd770f0ee2b43d538b4327c5dde57a945dba1e2797d38a1f70f99e03ddb6c5",
+      "bytes": 256579,
+      "contentType": "text/html",
+      "etag": null,
+      "lastModified": null,
+      "available": true,
+      "notModified": false,
+      "sourceId": "asge-antithrombotics-2016",
+      "kind": "discovery",
+      "checkedAt": "2026-12-08T00:44:25.190Z"
+    },
+    "a344b43e06a27aaf12c7d8c2fe5c2826ad33219fd2f862a68a5cb6888f0c84ad": {
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2021_a_1547_2282.pdf",
+      "finalUrl": "https://www.esge.com/assets/downloads/pdfs/guidelines/2021_a_1547_2282.pdf",
+      "hash": "9159aa1fb753a98f96445806a3df0703ca926de3ff22d253ff6e24a44bf7b6a1",
+      "bytes": 2333130,
+      "contentType": "application/pdf",
+      "etag": "\"1da08136d0ddb4a\"",
+      "lastModified": "Thu, 26 Oct 2023 13:50:49 GMT",
+      "available": true,
+      "notModified": false,
+      "sourceId": "bsg-esge-antithrombotics-2021",
+      "kind": "primary",
+      "checkedAt": "2026-12-08T00:44:25.190Z"
+    },
+    "3d5f1a9624a1bb23c7cdfa6e966ba1084dbaafe9041972cd331d228282f28482": {
+      "url": "https://www.esge.com/guidelines",
+      "finalUrl": "https://www.esge.com/guidelines",
+      "hash": "e207dea75b19d14e29208062dd4cc7d33dcc34fe6dc281112d3f2f31b9c47545",
+      "bytes": 3016,
+      "contentType": "text/html",
+      "etag": "\"1dd77720d0e42c8\"",
+      "lastModified": "Wed, 18 Nov 2026 15:32:42 GMT",
+      "available": true,
+      "notModified": false,
+      "sourceId": "bsg-esge-antithrombotics-2021",
+      "kind": "discovery",
+      "checkedAt": "2026-12-08T00:44:25.190Z"
+    },
+    "a921e860af41b0520077a951563c525a0a864544e72bf64b16aa9a6cd3c86ca6": {
+      "url": "https://gi.org/wp-content/uploads/2022/03/ACG-CAG-Guideline.pdf",
+      "finalUrl": "https://mediacdn.gi.org/giorgcdn/wp-content/uploads/2022/03/ACG-CAG-Guideline.pdf",
+      "hash": "c98aef1097cda748c2ba777d881b958cbcacbfe267f4e380a7d312e4fd41c5fc",
+      "bytes": 307967,
+      "contentType": "application/pdf",
+      "etag": "W/\"2ab5f2671fcfd34b4dc5c3f76eaf450e\"",
+      "lastModified": "Sun, 22 Mar 2026 20:58:04 GMT",
+      "available": true,
+      "notModified": false,
+      "sourceId": "acg-cag-antithrombotics-2022",
+      "kind": "primary",
+      "checkedAt": "2026-12-08T00:44:25.190Z"
+    },
+    "39b444b6e841f6ce8ce6392c30432334257a27b40791c5fe8d78febd3918f806": {
+      "url": "https://gi.org/guidelines/",
+      "finalUrl": "https://gi.org/guidelines/",
+      "hash": "c5d7a71504f23c5329dba7e3def0fb8474c83ece88e70efeac739d3522bd3ce8",
+      "bytes": 287830,
+      "contentType": "text/html",
+      "etag": null,
+      "lastModified": "Tue, 08 Dec 2026 00:43:26 GMT",
+      "available": true,
+      "notModified": false,
+      "sourceId": "acg-cag-antithrombotics-2022",
+      "kind": "discovery",
+      "checkedAt": "2026-12-08T00:44:25.190Z"
+    },
+    "dc1158c13388053259fef40c0adbdf8d7c0558c1c28530fa0b9410178385ce4f": {
+      "url": "https://www.bsg.org.uk/getmedia/68b5cf32-aa6a-49f7-af56-b85fc5f6a3e9/Addendum-Antiplatelet-03-06-24.pdf",
+      "finalUrl": "https://www.bsg.org.uk/getmedia/68b5cf32-aa6a-49f7-af56-b85fc5f6a3e9/Addendum-Antiplatelet-03-06-24.pdf",
+      "hash": "c3c53637faf3c195753d7adf21c22106feb788b757cd4793a4c2a65b067a5342",
+      "bytes": 233938,
+      "contentType": "application/pdf",
+      "etag": "\"638834164774666340\"",
+      "lastModified": "Wed, 21 May 2025 08:27:57 GMT",
+      "available": true,
+      "notModified": false,
+      "sourceId": "bsg-antithrombotic-addendum-2024",
+      "kind": "primary",
+      "checkedAt": "2026-12-08T00:44:25.190Z"
+    },
+    "2221655f5783aa61f38a01e3eb3fbf50e991122373a1c0fdb40a64f0f053d64f": {
+      "url": "https://www.bsg.org.uk/clinical-resource/updatet-endoscopy-in-patients",
+      "finalUrl": "https://www.bsg.org.uk/clinical-resource/updatet-endoscopy-in-patients",
+      "hash": "1823034744036739a6b5aa0f809f29504ba09b195af726d9c4bbc75b27373a4a",
+      "bytes": 118115,
+      "contentType": "text/html",
+      "etag": null,
+      "lastModified": null,
+      "available": true,
+      "notModified": false,
+      "sourceId": "bsg-antithrombotic-addendum-2024",
+      "kind": "discovery",
+      "checkedAt": "2026-12-08T00:44:25.190Z"
+    }
+  },
+  "changes": [
+    {
+      "sourceId": "asge-antithrombotics-2016",
+      "kind": "primary",
+      "url": "https://www.asge.org/docs/default-source/education/practice_guidelines/doc-antithrombotics.pdf",
+      "previousHash": null,
+      "hash": "f629180d4f847278bd3409aa0aef63cd2343f8dbfe69743356408e03bd853790",
+      "reason": "INITIAL_SNAPSHOT",
+      "requiresSemanticReview": true
+    },
+    {
+      "sourceId": "asge-antithrombotics-2016",
+      "kind": "discovery",
+      "url": "https://www.asge.org/home/resources/publications/guidelines",
+      "previousHash": null,
+      "hash": "6bcd770f0ee2b43d538b4327c5dde57a945dba1e2797d38a1f70f99e03ddb6c5",
+      "reason": "INITIAL_SNAPSHOT",
+      "requiresSemanticReview": true
+    },
+    {
+      "sourceId": "bsg-esge-antithrombotics-2021",
+      "kind": "primary",
+      "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2021_a_1547_2282.pdf",
+      "previousHash": null,
+      "hash": "9159aa1fb753a98f96445806a3df0703ca926de3ff22d253ff6e24a44bf7b6a1",
+      "reason": "INITIAL_SNAPSHOT",
+      "requiresSemanticReview": true
+    },
+    {
+      "sourceId": "bsg-esge-antithrombotics-2021",
+      "kind": "discovery",
+      "url": "https://www.esge.com/guidelines",
+      "previousHash": null,
+      "hash": "e207dea75b19d14e29208062dd4cc7d33dcc34fe6dc281112d3f2f31b9c47545",
+      "reason": "INITIAL_SNAPSHOT",
+      "requiresSemanticReview": true
+    },
+    {
+      "sourceId": "acg-cag-antithrombotics-2022",
+      "kind": "primary",
+      "url": "https://gi.org/wp-content/uploads/2022/03/ACG-CAG-Guideline.pdf",
+      "previousHash": null,
+      "hash": "c98aef1097cda748c2ba777d881b958cbcacbfe267f4e380a7d312e4fd41c5fc",
+      "reason": "INITIAL_SNAPSHOT",
+      "requiresSemanticReview": true
+    },
+    {
+      "sourceId": "acg-cag-antithrombotics-2022",
+      "kind": "discovery",
+      "url": "https://gi.org/guidelines/",
+      "previousHash": null,
+      "hash": "c5d7a71504f23c5329dba7e3def0fb8474c83ece88e70efeac739d3522bd3ce8",
+      "reason": "INITIAL_SNAPSHOT",
+      "requiresSemanticReview": true
+    },
+    {
+      "sourceId": "bsg-antithrombotic-addendum-2024",
+      "kind": "primary",
+      "url": "https://www.bsg.org.uk/getmedia/68b5cf32-aa6a-49f7-af56-b85fc5f6a3e9/Addendum-Antiplatelet-03-06-24.pdf",
+      "previousHash": null,
+      "hash": "c3c53637faf3c195753d7adf21c22106feb788b757cd4793a4c2a65b067a5342",
+      "reason": "INITIAL_SNAPSHOT",
+      "requiresSemanticReview": true
+    },
+    {
+      "sourceId": "bsg-antithrombotic-addendum-2024",
+      "kind": "discovery",
+      "url": "https://www.bsg.org.uk/clinical-resource/updatet-endoscopy-in-patients",
+      "previousHash": null,
+      "hash": "1823034744036739a6b5aa0f809f29504ba09b195af726d9c4bbc75b27373a4a",
+      "reason": "INITIAL_SNAPSHOT",
+      "requiresSemanticReview": true
+    }
+  ],
+  "blockers": [],
+  "history": [
+    {
+      "checkedAt": "2026-12-08T00:44:25.190Z",
+      "changes": [
+        {
+          "sourceId": "asge-antithrombotics-2016",
+          "kind": "primary",
+          "url": "https://www.asge.org/docs/default-source/education/practice_guidelines/doc-antithrombotics.pdf",
+          "previousHash": null,
+          "hash": "f629180d4f847278bd3409aa0aef63cd2343f8dbfe69743356408e03bd853790",
+          "reason": "INITIAL_SNAPSHOT",
+          "requiresSemanticReview": true
+        },
+        {
+          "sourceId": "asge-antithrombotics-2016",
+          "kind": "discovery",
+          "url": "https://www.asge.org/home/resources/publications/guidelines",
+          "previousHash": null,
+          "hash": "6bcd770f0ee2b43d538b4327c5dde57a945dba1e2797d38a1f70f99e03ddb6c5",
+          "reason": "INITIAL_SNAPSHOT",
+          "requiresSemanticReview": true
+        },
+        {
+          "sourceId": "bsg-esge-antithrombotics-2021",
+          "kind": "primary",
+          "url": "https://www.esge.com/assets/downloads/pdfs/guidelines/2021_a_1547_2282.pdf",
+          "previousHash": null,
+          "hash": "9159aa1fb753a98f96445806a3df0703ca926de3ff22d253ff6e24a44bf7b6a1",
+          "reason": "INITIAL_SNAPSHOT",
+          "requiresSemanticReview": true
+        },
+        {
+          "sourceId": "bsg-esge-antithrombotics-2021",
+          "kind": "discovery",
+          "url": "https://www.esge.com/guidelines",
+          "previousHash": null,
+          "hash": "e207dea75b19d14e29208062dd4cc7d33dcc34fe6dc281112d3f2f31b9c47545",
+          "reason": "INITIAL_SNAPSHOT",
+          "requiresSemanticReview": true
+        },
+        {
+          "sourceId": "acg-cag-antithrombotics-2022",
+          "kind": "primary",
+          "url": "https://gi.org/wp-content/uploads/2022/03/ACG-CAG-Guideline.pdf",
+          "previousHash": null,
+          "hash": "c98aef1097cda748c2ba777d881b958cbcacbfe267f4e380a7d312e4fd41c5fc",
+          "reason": "INITIAL_SNAPSHOT",
+          "requiresSemanticReview": true
+        },
+        {
+          "sourceId": "acg-cag-antithrombotics-2022",
+          "kind": "discovery",
+          "url": "https://gi.org/guidelines/",
+          "previousHash": null,
+          "hash": "c5d7a71504f23c5329dba7e3def0fb8474c83ece88e70efeac739d3522bd3ce8",
+          "reason": "INITIAL_SNAPSHOT",
+          "requiresSemanticReview": true
+        },
+        {
+          "sourceId": "bsg-antithrombotic-addendum-2024",
+          "kind": "primary",
+          "url": "https://www.bsg.org.uk/getmedia/68b5cf32-aa6a-49f7-af56-b85fc5f6a3e9/Addendum-Antiplatelet-03-06-24.pdf",
+          "previousHash": null,
+          "hash": "c3c53637faf3c195753d7adf21c22106feb788b757cd4793a4c2a65b067a5342",
+          "reason": "INITIAL_SNAPSHOT",
+          "requiresSemanticReview": true
+        },
+        {
+          "sourceId": "bsg-antithrombotic-addendum-2024",
+          "kind": "discovery",
+          "url": "https://www.bsg.org.uk/clinical-resource/updatet-endoscopy-in-patients",
+          "previousHash": null,
+          "hash": "1823034744036739a6b5aa0f809f29504ba09b195af726d9c4bbc75b27373a4a",
+          "reason": "INITIAL_SNAPSHOT",
+          "requiresSemanticReview": true
+        }
+      ],
+      "blockers": []
+    }
+  ],
+  "workQueue": [
+    {
+      "sourceId": "asge-antithrombotics-2016",
+      "rawHash": "f629180d4f847278bd3409aa0aef63cd2343f8dbfe69743356408e03bd853790",
+      "idempotencyKey": "2259aac63d288b84b6cda19ce0f6ad3c0fda85d2c72e4152ec58f6c9884cdbf4",
+      "status": "UNVERIFIED",
+      "reason": "PRIMARY_TEXT_AND_INDEPENDENT_LIVE_ADAPTERS_REQUIRED"
+    },
+    {
+      "sourceId": "bsg-esge-antithrombotics-2021",
+      "rawHash": "9159aa1fb753a98f96445806a3df0703ca926de3ff22d253ff6e24a44bf7b6a1",
+      "idempotencyKey": "c55f19c85a812881996727c39eec33e89539d9589d854a0ab650ce863b1048e4",
+      "status": "UNVERIFIED",
+      "reason": "PRIMARY_TEXT_AND_INDEPENDENT_LIVE_ADAPTERS_REQUIRED"
+    },
+    {
+      "sourceId": "acg-cag-antithrombotics-2022",
+      "rawHash": "c98aef1097cda748c2ba777d881b958cbcacbfe267f4e380a7d312e4fd41c5fc",
+      "idempotencyKey": "b365f14f88ef4af607f236e6c2776f1744fe51152304ae07923b10af8684cb95",
+      "status": "UNVERIFIED",
+      "reason": "PRIMARY_TEXT_AND_INDEPENDENT_LIVE_ADAPTERS_REQUIRED"
+    },
+    {
+      "sourceId": "bsg-antithrombotic-addendum-2024",
+      "rawHash": "c3c53637faf3c195753d7adf21c22106feb788b757cd4793a4c2a65b067a5342",
+      "idempotencyKey": "f5b87325fbb28dc0888d0f0a39a13394b5228cff688cc03263e80ff598123beb",
+      "status": "UNVERIFIED",
+      "reason": "PRIMARY_TEXT_AND_INDEPENDENT_LIVE_ADAPTERS_REQUIRED"
+    }
+  ],
+  "coverage": {
+    "registeredSources": 4,
+    "exhaustiveSocietyCoverage": false,
+    "completeEvidenceReview": false
+  },
+  "graphEvents": [
+    {
+      "taskType": "SOURCE_REVERIFICATION",
+      "sourceId": "asge-antithrombotics-2016",
+      "sourceHash": "f629180d4f847278bd3409aa0aef63cd2343f8dbfe69743356408e03bd853790",
+      "status": "not_started",
+      "reason": "INITIAL_SNAPSHOT"
+    },
+    {
+      "taskType": "SOURCE_REVERIFICATION",
+      "sourceId": "asge-antithrombotics-2016",
+      "sourceHash": "6bcd770f0ee2b43d538b4327c5dde57a945dba1e2797d38a1f70f99e03ddb6c5",
+      "status": "not_started",
+      "reason": "INITIAL_SNAPSHOT"
+    },
+    {
+      "taskType": "SOURCE_REVERIFICATION",
+      "sourceId": "bsg-esge-antithrombotics-2021",
+      "sourceHash": "9159aa1fb753a98f96445806a3df0703ca926de3ff22d253ff6e24a44bf7b6a1",
+      "status": "not_started",
+      "reason": "INITIAL_SNAPSHOT"
+    },
+    {
+      "taskType": "SOURCE_REVERIFICATION",
+      "sourceId": "bsg-esge-antithrombotics-2021",
+      "sourceHash": "e207dea75b19d14e29208062dd4cc7d33dcc34fe6dc281112d3f2f31b9c47545",
+      "status": "not_started",
+      "reason": "INITIAL_SNAPSHOT"
+    },
+    {
+      "taskType": "SOURCE_REVERIFICATION",
+      "sourceId": "acg-cag-antithrombotics-2022",
+      "sourceHash": "c98aef1097cda748c2ba777d881b958cbcacbfe267f4e380a7d312e4fd41c5fc",
+      "status": "not_started",
+      "reason": "INITIAL_SNAPSHOT"
+    },
+    {
+      "taskType": "SOURCE_REVERIFICATION",
+      "sourceId": "acg-cag-antithrombotics-2022",
+      "sourceHash": "c5d7a71504f23c5329dba7e3def0fb8474c83ece88e70efeac739d3522bd3ce8",
+      "status": "not_started",
+      "reason": "INITIAL_SNAPSHOT"
+    },
+    {
+      "taskType": "SOURCE_REVERIFICATION",
+      "sourceId": "bsg-antithrombotic-addendum-2024",
+      "sourceHash": "c3c53637faf3c195753d7adf21c22106feb788b757cd4793a4c2a65b067a5342",
+      "status": "not_started",
+      "reason": "INITIAL_SNAPSHOT"
+    },
+    {
+      "taskType": "SOURCE_REVERIFICATION",
+      "sourceId": "bsg-antithrombotic-addendum-2024",
+      "sourceHash": "1823034744036739a6b5aa0f809f29504ba09b195af726d9c4bbc75b27373a4a",
+      "status": "not_started",
+      "reason": "INITIAL_SNAPSHOT"
+    }
+  ],
+  "agentCalls": 0,
+  "modelCalls": 0,
+  "note": "Change detection does not establish guideline revision, supersession or verified guidance. No recurring model calls. Live extraction adapters are not configured."
+}
